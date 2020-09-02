@@ -1,11 +1,14 @@
-リリース実施前の修正について付記します。
+リリース実施前の修正について付記します。<br />
+このバージョンは包括的な検証は行っていないため、利用に際してはこれを踏まえ十分な確認を行ってください。<br />
+
+mwx ライブラリの更新方法は https://mwx.twelite.info/revisions を参照ください。<br />
+MWSDKライブラリの更新（依存MWSDKバージョンまたはより新しいもの）が必要になる場合があります。更新方法は https://sdk.twelite.info/latest を参照ください。
+
+***
 
 ## [0.1.6b1]
-ダウンロードリンク：
-https://github.com/monowireless/mwx/releases/tag/0.1.6b1
-
-依存するMWSDKバージョン（記載のMWSDKバージョンに対して本バージョンのファイルを差し替えてください）：
-https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
+> mwxライブラリ: https://github.com/monowireless/mwx/releases/tag/0.1.6b1 <br />
+> 依存MWSDKバージョン: https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
 
 - Serial1: デフォルトのポートは半導体の仕様では I2C と重複する DIO14,15 だが、通常 I2C に割り当てられるため DIO11(TxD), DIO9(RxD) とした。
 - Serial: ボーレートの指定で /100 が発生するが、主要なボーレートについてこの計算を省略するようにした。
@@ -26,12 +29,10 @@ https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOF
 - 設定: H/W UTIL メニューを追加。DIの状態表示、I2Cのプローブ、PAL EEPROM内容の表示。
 - 設定: 暗号化関連のメニューの追加
 
+***
 ## [4d8ce8b]
-ダウンロードリンク：
-https://github.com/monowireless/mwx/tree/f444f8a2f862ea50e880f9ca5523c7d490ea027f
-
-依存するMWSDKバージョン（記載のMWSDKバージョンに対して本バージョンのファイルを差し替えてください）：
-https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
+> mwxライブラリ: https://github.com/monowireless/mwx/tree/f444f8a2f862ea50e880f9ca5523c7d490ea027f  <br />
+> 依存MWSDKバージョン: https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
 
 * I2C関連の修正(TwoWireクラスを用いて実装されたコードとの親和性を向上するための修正）
   - requestFrom(false) の処理時に NO_STOP メッセージの送信コードが無かったため処理が正常に行われなかった。
