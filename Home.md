@@ -1,7 +1,11 @@
 リリース実施前の修正について付記します。
 
 ## [0.1.6b1]
+ダウンロードリンク：
 https://github.com/monowireless/mwx/releases/tag/0.1.6b1
+
+依存するMWSDKバージョン（記載のMWSDKバージョンに対して本バージョンのファイルを差し替えてください）：
+https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
 
 - Serial1: デフォルトのポートは半導体の仕様では I2C と重複する DIO14,15 だが、通常 I2C に割り当てられるため DIO11(TxD), DIO9(RxD) とした。
 - Serial: ボーレートの指定で /100 が発生するが、主要なボーレートについてこの計算を省略するようにした。
@@ -23,7 +27,11 @@ https://github.com/monowireless/mwx/releases/tag/0.1.6b1
 - 設定: 暗号化関連のメニューの追加
 
 ## [4d8ce8b]
+ダウンロードリンク：
 https://github.com/monowireless/mwx/tree/f444f8a2f862ea50e880f9ca5523c7d490ea027f
+
+依存するMWSDKバージョン（記載のMWSDKバージョンに対して本バージョンのファイルを差し替えてください）：
+https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
 
 * I2C関連の修正(TwoWireクラスを用いて実装されたコードとの親和性を向上するための修正）
   - requestFrom(false) の処理時に NO_STOP メッセージの送信コードが無かったため処理が正常に行われなかった。
