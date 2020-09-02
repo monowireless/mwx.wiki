@@ -6,8 +6,8 @@ MWSDKライブラリの更新（依存MWSDKバージョンまたはより新し�
 
 ***
 
-## [0.1.6b1]
-> mwxライブラリ: https://github.com/monowireless/mwx/releases/tag/0.1.6b1 <br />
+## [0.1.6b2]
+> mwxライブラリ: https://github.com/monowireless/mwx/releases/tag/0.1.6b2 <br />
 > 依存MWSDKバージョン: https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
 
 - Serial1: デフォルトのポートは半導体の仕様では I2C と重複する DIO14,15 だが、通常 I2C に割り当てられるため DIO11(TxD), DIO9(RxD) とした。
