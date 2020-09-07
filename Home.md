@@ -6,6 +6,16 @@ MWSDKライブラリの更新（依存MWSDKバージョンまたはより新し�
 
 ***
 
+## [6fd542c]
+* 10,100,1000による除算（商と余を同時に計算） div10(), div100(), div1000() を追加。値域を制限し乗算とビットシフトを中心に構成。
+* MWX_TWEWIRE_RCVBUFF のマクロ定義が冗長であったので削除。
+* 暗号化パケットの対応メソッドを追加 
+  - packet_rx::is_secure_pkt() : 受信パケットが暗号化されているかどうかの判定
+  - STG_STD::u8encmode() : インタラクティブモードでの暗号化設定を取得
+  - STG_STD::pu8enckeystr() : インタラクティブモードでの暗号化鍵バイト列の取得
+
+***
+
 ## [0.1.6b2]
 > mwxライブラリ: https://github.com/monowireless/mwx/releases/tag/0.1.6b2 <br />
 > 依存MWSDKバージョン: https://github.com/monowireless/MWSDK_COMMON_SNAP/releases/tag/MWSDK2020_08_UNOFFICIAL
