@@ -6,6 +6,10 @@ MWSDKライブラリの更新（依存MWSDKバージョンまたはより新し�
 
 ***
 
+## [0.1.6b3]
+* NOTICE PAL / PCA9632 のサポートを追加 (https://mwx.twelite.info/v/latest/boards/pal/pal_notice)
+* 除算を行わない 8bit と 0..1000 間のスケール関数を追加 (https://mwx.twelite.info/v/latest/api-reference/functions-1/utility/scale-utils)
+
 ## [6fd542c]
 * 10,100,1000による除算（商と余を同時に計算） div10(), div100(), div1000() を追加。値域を制限し乗算とビットシフトを中心に構成。
 * MWX_TWEWIRE_RCVBUFF のマクロ定義が冗長であったので削除。
