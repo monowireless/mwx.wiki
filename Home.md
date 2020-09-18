@@ -7,7 +7,7 @@ MWSDKライブラリの更新（依存MWSDKバージョンまたはより新し�
 ***
 
 ## [0.1.6b3]
-* NOTICE PAL / PCA9632 のサポートを追加 (https://mwx.twelite.info/v/latest/boards/pal/pal_notice)
+* NOTICE PAL / PCA9632 のサポートを追加 (解説 https://mwx.twelite.info/v/latest/boards/pal/pal_notice, サンプル https://github.com/monowireless/Act_samples/tree/master/Unit_using_PAL_NOTICE)
 * 除算を行わない 8bit と 0..1000 間のスケール関数を追加 (https://mwx.twelite.info/v/latest/api-reference/functions-1/utility/scale-utils)
 
 ***
