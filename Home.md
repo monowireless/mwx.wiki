@@ -5,3 +5,15 @@ mwx ライブラリの更新方法は https://mwx.twelite.info/revisions を参�
 MWSDKライブラリの更新（依存MWSDKバージョンまたはより新しいもの）が必要になる場合があります。更新方法は https://sdk.twelite.info/latest を参照ください。
 
 ***
+[af986ec]
+- pktparserクラスを追加しました (https://mwx.twelite.info/v/latest/api-reference/classes/pktparser)
+- serparser/pktparser を他のプラットフォームでビルドできるようサンプルを用意しました
+  (https://github.com/monowireless/mwx/tree/master/stdio)
+
+以下詳細
+- added pktparser which analyzes bytes array as serial message into packet detailed information.
+- modified twenet_instance_manager to pass a parameter when constructing an object.
+- added EncodeVolt(), DecodeVolt() to compress 16bit voltage value into 8bit.
+- modified CRC_u8Calc() or others to be passed const uint8_t*.
+- modified smplbuf which copy constructor/assigin operator is supported with alloc_local() allocator.
+- added build support for serparser/pktparser to build at standard io based platform at `stdio' folder. (tested only on macOS)
