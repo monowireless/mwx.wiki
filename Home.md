@@ -5,6 +5,9 @@ mwx ライブラリの更新方法は https://mwx.twelite.info/revisions を参�
 MWSDKライブラリの更新（依存MWSDKバージョンまたはより新しいもの）が必要になる場合があります。更新方法は https://sdk.twelite.info/latest を参照ください。
 
 ***
+[9d39fc1]
+- get_stream_helper() コードのリファインと読み書き位置のAPIの整備。
+
 [67bf238]
 - EEPROMクラスオブジェクトを追加 (https://mwx.twelite.info/v/latest/api-reference/predefined_objs/eeprom)
   - サンプル (https://github.com/monowireless/Act_samples/tree/master/Unit_EEPROM)
