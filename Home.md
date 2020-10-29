@@ -5,6 +5,11 @@ mwx ライブラリの更新方法は https://mwx.twelite.info/revisions を参�
 MWSDKライブラリの更新（依存MWSDKバージョンまたはより新しいもの）が必要になる場合があります。更新方法は https://sdk.twelite.info/latest を参照ください。
 
 ***
+[1bff15c]
+- NWK_SIMPLE 利用時に NWK_SIMPLE 形式でない他のパケット（ネットワーク利用無し）を受信する方法を追加。
+  `<< NWK_SIMPLE::receive_nwkless_pkt()`を追加してNWK_SIMPLEを初期化する。
+  このパケット情報を用いる場合は `.get_psRxDataApp()` による TWENET C ライブラリ層の構造体、および `.get_payload()` により得られるデータ配列 （`.get_psRxDataApp()->auData[]` を参照しているため、こちらを利用しても構いません）のみを利用してください。受信パケット(`auto&& rx = the_twelite.receiver.read()`)の他のメソッドから得られる情報は不定です。
+
 [9d39fc1]
 - get_stream_helper() コードのリファインと読み書き位置のAPIの整備。
 
